@@ -183,6 +183,7 @@
     {"name":"obj_secretStart","order":151,"path":"objects/obj_secretStart/obj_secretStart.yy",},
     {"name":"obj_secrettile","order":152,"path":"objects/obj_secrettile/obj_secrettile.yy",},
     {"name":"obj_serverMenu","order":153,"path":"objects/obj_serverMenu/obj_serverMenu.yy",},
+    {"name":"obj_setup","order":59,"path":"objects/obj_setup/obj_setup.yy",},
     {"name":"obj_shell","order":45,"path":"objects/obj_shell/obj_shell.yy",},
     {"name":"obj_skateboardgiver","order":155,"path":"objects/obj_skateboardgiver/obj_skateboardgiver.yy",},
     {"name":"obj_skateboardViewer","order":156,"path":"objects/obj_skateboardViewer/obj_skateboardViewer.yy",},

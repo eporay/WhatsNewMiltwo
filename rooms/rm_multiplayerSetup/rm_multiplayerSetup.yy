@@ -1,7 +1,7 @@
 {
   "$GMRoom":"v1",
   "%Name":"rm_multiplayerSetup",
-  "creationCodeFile":"",
+  "creationCodeFile":"rooms/rm_multiplayerSetup/RoomCreationCode.gml",
   "inheritCode":false,
   "inheritCreationOrder":false,
   "inheritLayers":false,
