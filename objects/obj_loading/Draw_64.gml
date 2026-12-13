@@ -1,2 +1,10 @@
-draw_sprite(spr_loadingBacon, 1, 480, 270);
-draw_sprite_part(spr_loadingBacon, 0, 0, 0, prg, 391, 187, 75);
+
+draw_set_colour(c_white)
+draw_set_alpha(1)
+draw_sprite(spr_escapeoventimer, (current_time/(1000/60))*0.35, 480, 270-32)
+draw_set_font(-1)
+draw_set_halign(1)
+draw_set_valign(1)
+draw_text(480,270+32,$"{round(loadprg*100)}%")
+draw_set_halign(0)
+draw_set_valign(0)

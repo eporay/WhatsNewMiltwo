@@ -7,5 +7,8 @@
 	"menunew_select_hotel0": "SUNNY HOTEL",
 	"menunew_select_hotel1": "HALLOWEEN HOTEL",
 	"menunew_select_hotel2": "DEV HOTEL - ALL LEVELS",
-"option_game_screenshake": "SCREEN SHAKE"
+"option_game_screenshake": "SCREEN SHAKE",
+	"m2setupoobe_yes": "YES",
+	"m2setupoobe_no": "NO",
+	"option_apply": "APPLY",
 }
