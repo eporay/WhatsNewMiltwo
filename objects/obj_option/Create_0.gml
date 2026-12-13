@@ -159,6 +159,14 @@ add_option_press(category, "option_credits", function()
     event_user(0);
     goto_menu(UnknownEnum.Value_21);
 }, new addPause_icon(8));
+if room = Mainmenu
+{
+	add_option_press(category, "option_modded_setup", function()
+{
+    room_goto(era_test)
+	instance_destroy()
+}, new addPause_icon(4));
+}
 array_push(menus, category);
 var AUDIO = create_menu(UnknownEnum.Value_1, UnknownEnum.Value_12, 48, function()
 {

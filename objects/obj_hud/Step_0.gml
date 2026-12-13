@@ -16,9 +16,11 @@ else
     hud_alpha = lerp(hud_alpha, _visible, 0.05);
     hud_alpha = approach(hud_alpha, _visible, 0.003);
 }
-
-    fpsy  = lerp(fpsy, room != initObject, 0.05);
-   fpsy = approach(fpsy, room != initObject, 0.003);
+var ye = 0
+if room != initObject && room != era_test
+ye = 1
+    fpsy  = lerp(fpsy, ye, 0.05);
+   fpsy = approach(fpsy, ye, 0.003);
 with (kettle)
 {
     if (obj_player.character == UnknownEnum.Value_4)

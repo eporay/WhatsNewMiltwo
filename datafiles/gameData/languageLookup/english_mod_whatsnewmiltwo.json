@@ -11,4 +11,7 @@
 	"m2setupoobe_yes": "YES",
 	"m2setupoobe_no": "NO",
 	"option_apply": "APPLY",
+"option_modded_title_setup": "REPLAY SETUP",
+"option_modded_setup": "REPLAY SETUP",
+"option_modded_desc_setup": "let's you replay the setup incase you missed something.",
 }
