@@ -10,6 +10,7 @@ kettle.cloudIndex = 0;
 kettle.offset = 0;
 kettle.shake = 0;
 depth = -500;
+fpsy = 0
 collectVis = ds_list_create();
 tv = {};
 tv.state = global.states.normal;

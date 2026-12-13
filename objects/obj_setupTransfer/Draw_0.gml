@@ -26,6 +26,8 @@ if sel <= _l
 		_desc = "This is a settings file, the global settings that you have in OM2 (or Miltu)\nlike audio, video, modded options, etc."
 	else if string_starts_with(files[sel], "sandbox")
 		_desc = "This is a sandbox save, it contains normal miltu save data and the\nautomatic mode in OM2 (or Miltu) is sandbox."
+		else if string_starts_with(files[sel], "demo")
+		_desc = "Oh Miltu Messy Demo save.\nNot sure why you would port this as it has no use."
 	else if string_starts_with(files[sel], "default")
 		_desc = "This is a reduntant save, it is generated when you load the game\nwithout a save (aka the debug console, room_goto for example).\nDo not transfer unless needed for some reason."
 	draw_set_valign(2)

@@ -7,8 +7,8 @@ var _ha = hud_alpha;
         draw_set_halign(fa_left);
 		var _x = 16;
         var _y = 508;
-        draw_text(_x, _y , string_concat("fps: ", string(fps)));
-		draw_text(_x, _y - 16 , string_concat("cpu fps: ", string(fps_real)));
+        draw_text(_x, _y + lerp(48, 0, fpsy), string_concat("fps: ", string(fps)));
+		draw_text(_x, _y - 16 + lerp(48, 0, fpsy), string_concat("cpu fps: ", string(fps_real)));
 if (_ha <= 0)
     exit;
 
