@@ -1,8 +1,3 @@
-if (!in_camera())
-{
-    var _x = x - camera_get_view_x(view_camera[0]);
-    _x = clamp(_x, 100, 860);
-    var _y = y - camera_get_view_y(view_camera[0]);
-    _y = clamp(_y, 100, 440);
-    draw_sprite(spr_hipnatueseLocator, locatorIndex, _x, _y);
-}
+locatorAlpha = approach(locatorAlpha, !in_camera(), 0.05)
+if locatorAlpha > 0
+	draw_sprite_ext(spr_hipnatueseLocator, current_time/150, clamp(x - camera_get_view_x(view_camera[0]), 100, 960 - 100), clamp(y - camera_get_view_y(view_camera[0]), 100, 540 - 100),1,1,0,c_white,locatorAlpha)

@@ -235,12 +235,25 @@ function doGrab()
             {
                 FMODevent_oneshot("event:/Sfx/Player/uppercut", x, y);
                 slapBuffer = false;
-                
+                if character = chars.skatenic
+				{
+					if coyote_time
+					vsp = -20;
+					else 
+					vsp = -21;
+					            repeat (4)
+            {
+				create_particleStatic(spr_shineeffect, x + irandom_range(-40, 40), y + irandom_range(-40, 40), 1, 1);
+
+            }
+				}
+				else  
+				{
                 if (coyote_time)
                     vsp = -17;
                 else
                     vsp = -12;
-                
+				}
                 if (character == UnknownEnum.Value_1)
                 {
                     vsp = -16;

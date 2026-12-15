@@ -1,11 +1,14 @@
 depth = target.depth + 2;
-
-if (target >= 0 && target.character == UnknownEnum.Value_5)
-    sprite_index = spr_player1chargeEffect;
-
-if (target >= 0 && target.character == UnknownEnum.Value_7)
+if (target >= 0 && target.character == chars.bacon_crash)
+{
+	sprite_index = spr_player3chargeEffect
+	depth = target.depth - 1;
+}
+else if (target >= 0 && (target.character == chars.bacon_dream || target.character == chars.bacon_redem))
+	sprite_index = spr_player1chargeEffect
+else if (target >= 0 && target.character == UnknownEnum.Value_7)
     sprite_index = spr_player3chargeEffect;
-if (target >= 0 && target.character ==10)
+else if (target >= 0 && target.character ==10)
     sprite_index = spr_skatenicchargeeffect;
 if target.state = global.states.jaronalaunch
 {

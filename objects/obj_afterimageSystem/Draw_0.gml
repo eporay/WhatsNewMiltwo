@@ -109,13 +109,21 @@ if (!ds_list_empty(afterimages))
                     alpha = 0.55;
                     fadeoutAlpha = 1;
                     break;
+					case 10:
+					                    gpu_set_blendmode(bm_add)
+						_blend = image_blend
+	                    _shd = true
+	                    break
             }
             
             if (visible)
                 draw_sprite_ext(sprite_index, image_index, x, y, image_xscale, 1, 0, _blend, image_alpha * alpha * fadeoutAlpha);
             
             if (_shd)
+			{
                 shader_reset();
+				gpu_set_blendmode(bm_normal)
+			}
         }
     }
 }

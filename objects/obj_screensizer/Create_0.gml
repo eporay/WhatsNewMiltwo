@@ -1,5 +1,13 @@
 depth = -998;
 global.debug = false;
+gameframe_init();
+global.gameframe_caption_text = "What's New, Miltwo?";
+global.gameframe_caption_font = font_dialogPlaceholder
+global.gameframe_caption_icon = spr_ico;
+mouse_in_window = false;
+gameframe_visible_time = 60;
+mouseX = mouse_x;
+mouseY = mouse_y;
 lap2alt = false;
 hue = 0;
 huevsp = 0;

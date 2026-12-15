@@ -2,7 +2,9 @@ global.rooms = [];
 
 for (var i = 0; room_exists(i); i++)
     global.rooms[i] = room_get_name(i);
-
+global.shinfo_objects = [];
+for (var i = 0; object_exists(i); i++)
+    global.shinfo_objects[i] = object_get_name(i);
 function meta_noclip()
 {
     return 
@@ -23,6 +25,39 @@ function meta_morph()
     {
         description: "makes you able to morph in online mode"
     };
+}
+function meta_instance_create()
+{
+    return 
+    {
+        arguments: ["obj", "x", "y"],
+        suggestions: [global.shinfo_objects, mouseArgumentType.worldX, mouseArgumentType.worldY],
+        description: "spawns an object of your choice."
+    };
+}
+
+function sh_instance_create(arg0)
+{
+    arg0[1] = asset_get_index(arg0[1])
+    if arg0[1]
+	{
+		for (var i = 2; i <= 3; i++)
+		{
+			if is_undefined(arg0[i])
+				arg0[i] = 0
+			else if is_string(arg0[i])
+			{
+				arg0[i] = string_digits(arg0[i])
+				if string_length(arg0[i]) > 0 
+					arg0[i] = real(arg0[i])
+				else
+					arg0[i] = 0
+			}
+			else if !is_real(arg0[i])
+				arg0[i] = 0
+		}
+		instance_create(arg0[2], arg0[3], arg0[1])
+	}
 }
 function sh_morph(arg0)
 {

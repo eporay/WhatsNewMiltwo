@@ -45,7 +45,7 @@ else
 			{
 				show_debug_message($"transfering file: {files[i]}")
 				
-				var _og = $"{dir}/{files[i]}", _tar = $"{game_save_id}/{files[i]}"
+				var _og = $"{dir}/{files[i]}", _tar = $"{game_save_id}/ohMiltu/{files[i]}"
 				if file_exists(_tar) //please just work idk man
 				{
 					var _d = $"{game_save_id}/transferbackup"

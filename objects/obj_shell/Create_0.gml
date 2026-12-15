@@ -38,6 +38,16 @@ savedHistoryFilePath = global.wsbMOmInfo.dir + "rt-shell-saved-history.data";
 loadedSavedHistory = false;
 loadedHistoryscrolled = false;
 whitelist = -4;
+enum mouseArgumentType
+{
+	worldX,
+	worldY,
+	guiX,
+	guiY,
+	instanceId,
+	objectId
+}
+
 activeMouseArgType = undefined;
 activeMouseArgValue = "";
 event_user(0);

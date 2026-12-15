@@ -98,12 +98,33 @@ function scr_player_superjump()
 		//}
         if ((global.pky_run2 || global.pky_grab2) && sprite_index != spr_player_spinout)
         {
+			if character = chars.skatenic 
+			{
+				 slapBuffer = false;
+            state = global.states.mach2;
+            movespeed = 13;
+            scale = 1.7;
+            image_speed = 0.5;
+            image_index = 0;
+            sprite_index = spr_skatenic_wallclimbcancel;
+            vsp = -7;
+            jumpstop = true;
+            flash = true;
+            
+            if (sign(move) != 0)
+                xscale = sign(move);
+            else if (sign(hsp) != 0)
+                xscale = sign(hsp);
+			}
+			else
+			{
             if (character == UnknownEnum.Value_6)
                 instance_create(x, y, obj_player2_rocket);
             
             sprite_index = sprites.superjumpcancelstart;
             image_index = 0;
             FMODevent_oneshot("event:/Sfx/Player/superjumpcancel", x, y);
+			}
         }
         
         if (place_meeting(x, y - 1, obj_solid) && !place_meeting(x, y - 1, obj_ballofbeer))

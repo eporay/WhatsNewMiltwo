@@ -102,7 +102,7 @@ with (obj_hipnatuese)
     if (room == rank_room)
     {
         instance_destroy();
-        instance_create(900, 900, obj_hipnatueseDead);
+        instance_create(x, y, obj_hipnatueseDead);
         exit;
     }
     

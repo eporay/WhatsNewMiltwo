@@ -1,3 +1,35 @@
+exception_unhandled_handler(function(e)
+{
+	audio_stop_all()
+	try{FMODstopAll()}catch(e){}
+	audio_master_gain(0.5)
+	audio_play_sound(aud_crash1, 1, 0)
+	var _str = ""
+	if struct_exists(e, "stacktrace")
+	{
+		if is_array(e.stacktrace)
+		{
+			for (var i = 0; i < array_length(e.stacktrace); i++)
+				_str += $"{e.stacktrace[i]}\n"
+		}
+		else
+			_str = $"{e.stacktrace}"
+	}
+	if struct_exists(e, "longMessage") && struct_exists(e, "message")
+	{
+		var _e = (GM_build_type == "run" ? "- Source ??w?? -" : $"- Build {string_delete(string(date_get_year(GM_build_date)),0,2)}w{date_get_week(GM_build_date)} -") + $"\n\n{e.message}\n\n{_str}\n{e.longMessage}"
+		show_message($"CRASH\n\n\n{_e}")
+		if show_question($"Would you like to copy the crash information to your clipboard?")
+			clipboard_set_text(_e)
+	}
+	else
+	{
+		try {show_message($"hard crash: {_e}")}
+		catch(e) {show_message("heavy crash, unable to load info")}
+	}
+	audio_stop_all()
+    return 0
+})
 gml_release_mode(true);
 texturegroup_set_mode(true, false, spr_pixel);
 scheduler_resolution_set(16);

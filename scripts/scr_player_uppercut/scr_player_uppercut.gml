@@ -29,7 +29,11 @@ function scr_player_uppercut()
         
         if (buffers.afterimageMach == 0)
         {
-            buffers.afterimageMach = 4;
+            buffers.afterimageMach = character = chars.skatenic  ? 5 :4;
+			if character = chars.skatenic 
+			{
+				create_particleStatic(spr_shineeffect, x , y , 1, 1);
+			}
             create_machEffect(sprite_index, image_index, x, y, xscale, 1);
         }
     }

@@ -10,7 +10,8 @@ if (!ds_list_empty(afterimages))
             {
                 case UnknownEnum.Value_1:
                 case UnknownEnum.Value_6:
-                    if (type == UnknownEnum.Value_6)
+				case 10:
+                    if (type != UnknownEnum.Value_1)
                         image_alpha -= 0.05;
                     else
                         image_alpha -= 0.15;

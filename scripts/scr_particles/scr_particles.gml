@@ -122,7 +122,13 @@ function create_selectcolorAfterimage(arg0, arg1, arg2, arg3, arg4, arg5 = 0.8, 
     q.selectcolor2 = arg7;
     return q;
 }
-
+function create_coloraddAfterimage(arg0, arg1, arg2, arg3, arg4, arg5 = 0.8, arg6 = c_white)
+{
+    var q = create_afterimage(arg0, arg1, arg2, arg3, arg4, arg5);
+    q.image_blend = arg6;
+    q.type = 10;
+    return q;
+}
 function create_blur_effect(arg0, arg1, arg2, arg3, arg4)
 {
     var q = create_afterimage(arg0, arg1, arg2, arg3, arg4, 0.8);

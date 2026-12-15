@@ -19,7 +19,18 @@ function scr_player_normal()
         
         buffers.step--;
     }
-    
+    if character == chars.skatenic
+	{
+		if jumpBuffer > 0 && ((((global.pky_up && global.dirGround) || (global.pky_superjump && !global.dirGround)) && grounded) && !place_meeting(x, y - 32, obj_solid))
+	    {
+			jumpBuffer = 0
+
+	        image_index = 0;
+	        sprite_index = sprites.superjumpprepstart;
+	        state = global.states.superjumpprep;
+	        exit;
+	    }
+	}
     if (move != 0)
     {
         if (sprite_index != sprites.move && sprite_index != sprites.land2 && sprite_index != sprites.machslideend && sprite_index != sprites.breakdance)

@@ -1,4 +1,6 @@
-draw_set_colour(c_white);
-draw_set_font(-1);
-draw_set_halign(fa_center);
-draw_textEX(480, 206, "This is a TECH DEMO for 'What's Shakin', Bacon?'#Whilst not finished, this should showcase the progress of Great Engine 2#Press Z to begin##F1 - Restart Level###v0.3.5");
+draw_set_colour(c_white)
+draw_set_font(global.creditsfont)
+draw_set_halign(0)
+draw_set_valign(0)
+draw_textEX(32, 32, $"Not everyone is credited yet, as more builds#come more people will be credited##And most code was ported from Miltwo commits#credits to pawkone#[wave2]hope you get better soon c(:[clear]###[J] to continue")
+draw_set_alpha(1)

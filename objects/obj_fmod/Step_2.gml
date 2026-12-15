@@ -9,9 +9,9 @@ else
 fmod_studio_system_set_parameter_by_name("MasterVolume", global.MasterVolume, true);
 unfoxusvol = approach(unfoxusvol, !focus && global.unfocus_mute, 0.05);
 fmod_studio_system_set_parameter_by_name("unfocusMute", unfoxusvol, true);
-audio_master_gain((1 - (unfoxusvol * unfoxusvol)) * (global.MasterVolume * global.MasterVolume) * 1.2);
-audio_group_set_gain(audioGroupSfx, global.SfxVolume * global.SfxVolume);
-audio_group_set_gain(audioGroupMusic, global.MusicVolume * global.MusicVolume);
+audio_master_gain((1-(unfoxusvol*unfoxusvol)) * ((global.MasterVolume+global.MasterVolume+sin(global.MasterVolume*pi/2))/3) * 0.9)
+audio_group_set_gain(audioGroupSfx, ((global.SfxVolume+global.SfxVolume+sin(global.SfxVolume*pi/2))/3) * 1.05, 0)
+audio_group_set_gain(audioGroupMusic, ((global.MusicVolume+global.MusicVolume+sin(global.MusicVolume*pi/2))/3), 0)
 fadee = approach(fadee, 1 - fmod_studio_system_get_parameter_by_name("musicfade").final_value, 0.016666666666666666);
 global.music_fade = approach(global.music_fade, 1, 0.011111111111111112);
 

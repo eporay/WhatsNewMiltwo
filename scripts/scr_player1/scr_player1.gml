@@ -190,10 +190,12 @@ function scr_player_dreamcrusher()
         image_index = 0;
         vsp = 0;
         hsp = 0;
+		
         state = global.states.freefallland;
         movespeed = abs(movespeed);
         shake_camera(10, 15);
         plrsnds_play(sfx.slam, x, y);
+		create_particleStatic(spr_groundpoundeffect, x, y, 1, -2);
     }
 	    if (character == 10)
     {

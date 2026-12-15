@@ -47,7 +47,18 @@ function scr_player_mach2()
         movespeed += _accel;
 	else if (sprite_index == spr_milton_longjump || sprite_index == spr_milton_longjumpend)
 		movespeed += 0.005
-		
+		    if character == chars.skatenic
+	{
+		if jumpBuffer > 0 && ((((global.pky_up && global.dirGround) || (global.pky_superjump && !global.dirGround)) && grounded) && !place_meeting(x, y - 32, obj_solid))
+	    {
+			jumpBuffer = 0
+
+	        image_index = 0;
+	        sprite_index = sprites.superjumpprepstart;
+	        state = global.states.superjumpprep;
+	        exit;
+	    }
+	}
     if global.pky_grab && grounded && (sprite_index == spr_milton_longjump || sprite_index == spr_milton_longjumpend)
     {
 		if (move != 0)
