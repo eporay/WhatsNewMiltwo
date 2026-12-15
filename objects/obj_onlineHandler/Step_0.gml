@@ -82,7 +82,7 @@ if (playerupdate >= 2)
     buffer_write(playerBuff, buffer_u16, global.patternSpr);
     buffer_write(playerBuff, buffer_u8, p.palIndex);
     
-    if (_prophunt || morph)
+    if (_prophunt )
         buffer_write(playerBuff, buffer_s8, global.prophuntmode.select);
     else
         buffer_write(playerBuff, buffer_s8, -1);

@@ -39,6 +39,9 @@
     "name":"spr_hipnatuese_intro",
     "path":"sprites/spr_hipnatuese_intro/spr_hipnatuese_intro.yy",
   },
-  "spriteMaskId":null,
+  "spriteMaskId":{
+    "name":"spr_player_mask",
+    "path":"sprites/spr_player_mask/spr_player_mask.yy",
+  },
   "visible":true,
 }
